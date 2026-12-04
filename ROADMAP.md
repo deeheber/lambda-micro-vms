@@ -12,10 +12,10 @@ then work through the GitHub issues below from top to bottom.
 | [GitHub issue #17: Cleanup sweep](https://github.com/deeheber/lambda-micro-vms/issues/17) | Add a cleanup backstop before launching several VMs. |
 | [GitHub issue #16: Multiple VMs](https://github.com/deeheber/lambda-micro-vms/issues/16) | Compare multiple VMs to observe separate identities and state, then explore launch latency and quotas. |
 | [GitHub issue #4: Session launcher](https://github.com/deeheber/lambda-micro-vms/issues/4) | Automate session launch and token creation after practicing those steps manually. |
-| [GitHub issue #7: WebSockets, HTTP/2 and gRPC](https://github.com/deeheber/lambda-micro-vms/issues/7) | Move from individual HTTP requests to interactive connections, starting with WebSockets. |
-| [GitHub issue #2: Lifecycle hooks](https://github.com/deeheber/lambda-micro-vms/issues/2) | Learn how to manage connections across suspend/resume, then explore termination cleanup and startup optimization. |
-| [GitHub issue #6: Private networking](https://github.com/deeheber/lambda-micro-vms/issues/6) | Reach a private endpoint after learning the basic lifecycle and permissions. |
+| [GitHub issue #7: WebSockets](https://github.com/deeheber/lambda-micro-vms/issues/7) | Move from individual HTTP requests to interactive connections. HTTP/2 and gRPC are optional extras. |
+| [GitHub issue #2: Lifecycle hooks](https://github.com/deeheber/lambda-micro-vms/issues/2) | Learn how to manage connections across suspend/resume and clean up on termination. Startup optimization is optional. |
 | [GitHub issue #13: Agent sandbox](https://github.com/deeheber/lambda-micro-vms/issues/13) | Combine the earlier lessons into an agent's disposable execution environment. |
+| [GitHub issue #6: Private networking](https://github.com/deeheber/lambda-micro-vms/issues/6) | Optional: reach a private endpoint in a VPC. The agent sandbox does not need it. |
 
 ## One app, saved at each lesson
 
